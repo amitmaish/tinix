@@ -15,10 +15,11 @@
       imports = [
         ./8bitdo.nix
         ./blender.nix
+        ./cargo_nice_plug
         ./emulator.nix
         ./indestructabletype.nix
-        ./tom7fonts
         ./rust_shell.nix
+        ./tom7fonts
         inputs.flake-parts.flakeModules.easyOverlay
       ];
       systems = ["x86_64-linux" "aarch64-linux" "aarch64-darwin" "x86_64-darwin"];
@@ -41,9 +42,10 @@
         overlayAttrs = {
           inherit
             (config.packages)
-            azahar-bin
             _8bitdo_ultimate_v2
+            azahar-bin
             blender-bin
+            cargo-nice-plug
             cemu-bin
             ukmm-bin
             ;
