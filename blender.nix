@@ -11,7 +11,7 @@
       undmg,
     }: let
       pname = "blender-bin";
-      version = "5.2.0";
+      version = "5.3.1";
       meta = {
         inherit (pkgs.blender.meta) license homepage description mainProgram longDescription;
         platforms = [
@@ -23,8 +23,8 @@
         inherit pname version meta;
 
         src = fetchurl {
-          url = "https://mirrors.iu13.net/blender/release/Blender5.2/blender-${version}-macos-arm64.dmg";
-          hash = "sha256-7U2DkBZt7F6gooE6A9tiIfIGzgFkQr5/WfQddglyVoo=";
+          url = "https://mirrors.iu13.net/blender/release/Blender5.3/blender-${version}-macos-arm64.dmg";
+          hash = "sha256-BgM/i1eofcKc2TrQBGy5uKq/3MfwNBS/MdZSZw2nKI8=";
         };
         dontBuild = true;
         dontStrip = true;
